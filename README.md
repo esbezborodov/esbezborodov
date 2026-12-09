@@ -1,8 +1,12 @@
 # Egor Bezborodov
 
-Embedded software engineer. I write firmware for ARM Cortex-M microcontrollers in C,
-bare-metal and with FreeRTOS, and design the hardware it runs on — from the schematic
-and the PCB to the enclosure.
+Embedded Software Engineer with 3 years of professional experience, primarily focused on firmware development for retail and point-of-sale (POS) equipment, including electronic weighing scales, label printers, and fiscal printers.
+
+My core expertise includes embedded C programming, ARM Cortex-M microcontrollers, peripheral drivers, bare-metal development, FreeRTOS, bootloaders, and hardware debugging.
+
+I also have experience developing firmware for UAV systems and LiDAR-based security equipment.
+
+Currently expanding my expertise in Embedded Linux and ARM Cortex-A platforms.
 
 - Embedded software developer
 - B.Sc. in Electronic Design and Technology, Bauman Moscow State Technical University, 2026
