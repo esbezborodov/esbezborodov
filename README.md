@@ -1,41 +1,52 @@
 # Egor Bezborodov
 
-Embedded Software Engineer with 3 years of professional experience, primarily focused on firmware development for retail and point-of-sale (POS) equipment, including electronic weighing scales, label printers, and fiscal printers.
+**Embedded Software / Firmware Engineer**
 
-My core expertise includes embedded C programming, ARM Cortex-M microcontrollers, peripheral drivers, bare-metal development, FreeRTOS, bootloaders, and hardware debugging.
+I develop embedded firmware in C for ARM Cortex-M devices, from peripheral drivers and real-time applications to bootloaders, on-target debugging, and production testing. I have over three years of professional experience with retail equipment, weighing systems, printers, and other embedded devices.
 
-I also have experience developing firmware for UAV systems and LiDAR-based security equipment.
+I also design and prototype hardware, including schematics, PCBs, and enclosures. I am expanding my knowledge of Embedded Linux and interested in connected devices, industrial IoT, and the development and management of technology products.
 
-Currently expanding my expertise in Embedded Linux and ARM Cortex-A platforms.
+## Engineering experience
 
-- Embedded software developer
-- B.Sc. in Electronic Design and Technology, Bauman Moscow State Technical University, 2026
-- M.Sc. student at HSE University, MIEM (expected 2028)
-- English: B2 (Upper-Intermediate)
-- Open to relocation
+- Developed automated functional-test firmware for fiscal printers that is now used in production.
+- Built and debugged weighing-module firmware from scratch, including ADC acquisition, filtering, calibration, and device communication.
+- Developed FreeRTOS firmware for a display and keypad board that reached pilot testing.
+- Built an XMODEM bootloader prototype with firmware signature verification and am developing a USB DFU version.
 
-## Skills
-
-| Area        | Tools                                                                          |
-|-------------|--------------------------------------------------------------------------------|
-| Languages   | C, Python, ARM assembly (basics)                                               |
-| MCUs        | STM32 (F1, F4), Artery AT32 (F4), MegaHunt (Cortex-M0, Cortex-M4)               |
-| Firmware    | Bare metal (CMSIS, registers), STM32 HAL / LL, FreeRTOS, bootloaders with USB DFU and micro-ecc, Flash and OTP programming |
-| Peripherals | DMA, timers, interrupts, internal and external ADCs                            |
-| Interfaces  | UART, SPI, I2C, CAN, USB, RS-232, RS-485, Bluetooth, LoRa                      |
-| Toolchain   | GCC, CMake, Make, OpenOCD, Keil MDK, STM32CubeIDE, VS Code, Git, GitHub Actions, Linux, macOS, bash |
-| Debugging   | GDB with ST-Link / J-Link, oscilloscope, logic analyzer, soldering and SMD rework |
-| Hardware    | Schematic capture and PCB layout in Altium Designer, enclosure design in KOMPAS-3D, 3D printing, design documentation to GOST |
-
-## Projects
+## Personal projects
 
 | Project | Description |
-|---------|-------------|
-| [mh_scales](https://github.com/esbezborodov/mh_scales) | Load cell scale with tilt detection: MegaHunt MH1706, HX711, ADXL345, custom PCB, 3D-printed enclosure. Bachelor's thesis, firmware port to GCC in progress |
-| [scales_stm32](https://github.com/esbezborodov/scales_stm32) | 5 kg scale on STM32F103 with HX711 and LCD1602: register-level drivers, host unit tests, CI |
-| [mcu_hw](https://github.com/esbezborodov/mcu_hw) | STM32 NUCLEO-F103RB: rotary encoder driving a 7-segment display |
+| --- | --- |
+| [mh_scales](https://github.com/esbezborodov/mh_scales) | Bachelor's thesis: a bench-top scale with tilt detection, based on MegaHunt MH1706, HX711 and ADXL345. Includes firmware, a custom PCB, a 3D-printed enclosure, prototype photos, and test documentation. |
+| [scales_stm32](https://github.com/esbezborodov/scales_stm32) | A 5 kg digital scale on STM32F103 with an HX711 ADC, I2C LCD, and a custom PCB. Bare-metal firmware with register-level drivers, host-side unit tests, and CI. |
+| [mcu_hw](https://github.com/esbezborodov/mcu_hw) | Bare-metal STM32F103 firmware using a hardware timer in encoder mode to control a seven-segment display. |
 
+## Technical skills
+
+| Area | Technologies and tools |
+| --- | --- |
+| Programming | C, C++, Python, Bash, basic ARM assembly |
+| Embedded platforms | ARM Cortex-M, STM32, Artery AT32, MegaHunt |
+| Firmware | Bare metal, CMSIS, STM32 HAL/LL, FreeRTOS, peripheral drivers, bootloaders |
+| Interfaces and peripherals | UART, SPI, I2C, CAN, USB, RS-232, RS-485, LoRa, Bluetooth, ADC, DMA, GPIO, timers, Flash, OTP |
+| Build and testing | GCC, CMake, Make, Keil MDK, STM32CubeIDE, Git, GitHub Actions, functional testing |
+| Debugging | GDB, OpenOCD, ST-Link, J-Link, oscilloscope, logic analyzer |
+| Hardware | Altium Designer, KOMPAS-3D, PCB design, prototyping and 3D printing |
+
+## Research and publications
+
+Co-authored two IEEE conference papers on energy-efficient wireless communication for IoT systems. My work with research colleagues included prototype and firmware development, field testing, data analysis, and manuscript preparation.
+
+- [Energy-Efficient Internet of Things Technology Networks Based on the LoRa Communication Module](https://doi.org/10.1109/ICIEAM65163.2025.11028346) — IEEE ICIEAM, 2025.
+- [Methods and Models of Data Transmission for Ionizing Radiation Registration Systems](https://doi.org/10.1109/SmartIndustryCon68821.2026.11493029) — IEEE SmartIndustryCon, 2026.
+
+## Education
+
+- **HSE University, MIEM** — M.Sc. student, expected 2028.
+- **Bauman Moscow State Technical University** — B.Sc., Electronic Design and Technology, 2026.
 
 ## Contact
 
-[Email](mailto:bezborodovyegor@gmail.com) · [Telegram](https://t.me/esbezborodov) · [LinkedIn](https://www.linkedin.com/in/egor-bezborodov-aa046940b?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+Open to embedded software and firmware engineering opportunities, including international projects and relocation.
+
+[LinkedIn](https://www.linkedin.com/in/egor-bezborodov-aa046940b/) · [Telegram](https://t.me/esbezborodov) · [Email](mailto:bezborodovyegor@gmail.com)
